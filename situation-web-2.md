@@ -26,6 +26,14 @@ voici le schémas représentant l'infrastructure analysée :
   * le links à échouer.
 ## 2. Collecte des symptômes
 
+## listes des outils 
+- Wireshark
+- netstat -nltpu
+- ps -A
+- links
+- nano
+
+
 
 
 
