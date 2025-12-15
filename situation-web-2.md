@@ -18,9 +18,12 @@
   * pour le serveur WWW, je le lance avec la commande apache2ctl start.
 
 voici le schémas représentant l'infrastructure analysée : 
-<img width="1850" height="870" alt="image" src="https://github.com/user-attachments/assets/0c610ce5-670d-4c62-ad32-1eb7faa7543b" />
+<img width="1650" height="750" alt="image" src="https://github.com/user-attachments/assets/0c610ce5-670d-4c62-ad32-1eb7faa7543b" />
 
+- Pour vérifier le bug, faut aller dans le pc de direction et j'utilise la commande links http://www.woodytoys.lab.
+<img width="802" height="167" alt="Capture d&#39;écran 2025-12-15 140403" src="https://github.com/user-attachments/assets/ca242601-ddab-4f39-8ef4-34b5b883f217" />
 
+  * le links à échouer.
 ## 2. Collecte des symptômes
 
 
