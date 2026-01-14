@@ -3,8 +3,7 @@
 
 - Auteur(s) : Kinet Rayan 
 - Date : 14 janvier 2026
-- Usage des IAGs : aucun
-
+- Usage des IAGs : J'ai utiliser l'IA juste pour corriger l'orthographes et les formulations des phrases.
 
 ## 1. Bug Report
 - Suite à une maintenance récente, le serveur web de Woodytoys présente un dysfonctionnement : le site www.woodytoys.lab
