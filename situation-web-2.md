@@ -21,10 +21,12 @@ voici le schémas représentant l'infrastructure analysée :
 
 ### Pour vérifier le bug, il faut se rendre sur le PC de direction et utiliser la commande suivante : links.http://www.woodytoys.lab.
 <img width="802" height="167" alt="Capture d&#39;écran 2025-12-15 140403" src="https://github.com/user-attachments/assets/ca242601-ddab-4f39-8ef4-34b5b883f217" />
+
 - le links à échouer.
 
 ### En revanche, si l’on utilise la commande suivante :
 <img width="803" height="575" alt="image" src="https://github.com/user-attachments/assets/fd8f57ce-b232-4b58-879c-5073d253369f" />
+
 - Le site blog s’affiche correctement.
  
 ## 2. Collecte des symptômes
